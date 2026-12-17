@@ -52,7 +52,7 @@ Database yang digunakan pada praktikum ini adalah `latihan_oop` dengan tabel `ar
 
 **Dokumentasi 2. Database**
 
-[MASUKKAN SCREENSHOT DATABASE latihan_oop DAN TABEL artikel DI SINI]
+![masukan](ss21/2foto.png)
 
 ### 4.3 Pembuatan Endpoint GET
 
@@ -66,7 +66,7 @@ Hasil pengujian menunjukkan bahwa data artikel berhasil ditampilkan dalam format
 
 **Dokumentasi 3. Hasil GET API**
 
-[MASUKKAN SCREENSHOT HASIL JSON GET API DI SINI]
+![masukan](ss21/3foto.png)
 
 ### 4.4 Implementasi Fetch API
 
@@ -78,7 +78,7 @@ Hasil pengujian menunjukkan bahwa daftar artikel berhasil ditampilkan pada brows
 
 **Dokumentasi 4. Hasil Fetch API**
 
-[MASUKKAN SCREENSHOT HALAMAN demo_api.php YANG MENAMPILKAN ARTIKEL DI SINI]
+![masukan](ss21/4foto.png)
 
 ### 4.5 Pembuatan dan Pengujian POST API
 
@@ -90,7 +90,7 @@ Hasil pengujian menunjukkan bahwa artikel berhasil ditambahkan dengan status HTT
 
 **Dokumentasi 5. POST Berhasil**
 
-[MASUKKAN SCREENSHOT HASIL POST DENGAN STATUS HTTP 201 DI SINI]
+![masukan](ss21/5foto.png)
 
 ### 4.6 Pengujian Autentikasi
 
@@ -100,7 +100,7 @@ Sistem menolak permintaan tersebut dan memberikan status HTTP 401 Unauthorized. 
 
 **Dokumentasi 6. Pengujian Autentikasi**
 
-[MASUKKAN SCREENSHOT STATUS HTTP 401 DI SINI]
+![masukan](ss21/6foto.png)
 
 ### 4.7 Pengujian Validasi Input
 
@@ -110,7 +110,7 @@ Sistem menolak data tersebut dan menampilkan pesan bahwa judul dan isi wajib dii
 
 **Dokumentasi 7. Pengujian Validasi**
 
-[MASUKKAN SCREENSHOT STATUS HTTP 400 DI SINI]
+![masukan](ss21/7foto.png)
 
 ### 4.8 Verifikasi Data pada Database
 
@@ -120,7 +120,7 @@ Hasil pemeriksaan menunjukkan bahwa data artikel berhasil tersimpan di database.
 
 **Dokumentasi 8. Data Artikel Tersimpan**
 
-[MASUKKAN SCREENSHOT DATA ARTIKEL DI TABEL artikel PADA phpMyAdmin DI SINI]
+![masukan](ss21/8foto.png)
 
 ## 5. HASIL PENGUJIAN
 
