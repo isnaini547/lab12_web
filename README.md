@@ -44,7 +44,7 @@ Fetch API merupakan fitur JavaScript yang digunakan untuk melakukan request ke s
 Pada tahap awal dilakukan pengaktifan Apache dan MySQL melalui XAMPP agar aplikasi PHP dan database dapat dijalankan secara lokal.
 
 **Dokumentasi 1. XAMPP**
-![masukan](ss21/foto1.png)
+![masukan](ss21/1foto.png)
 
 ### 4.2 Persiapan Database
 
